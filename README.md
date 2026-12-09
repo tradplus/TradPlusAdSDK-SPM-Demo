@@ -13,7 +13,7 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 - iOS 15.0+
 - 直接打开 `TradPlusDemo.xcodeproj`（无需 CocoaPods）
 
-## 已集成的 SPM 包（15.18.0）
+## 已集成的 SPM 包（15.19.0）
 
 | 包 | 说明 |
 |---|---|
@@ -35,6 +35,7 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 | [TPMediationHelper](https://github.com/tradplus/pod_TPMediationHelper_sdk) | 测试与排查工具 `1.4.2` |
 
 > `TPCrossAdapter` 已默认包含在 `TradPlusAdSDK-SPM` 主包中，无需单独添加。
+> Google Mobile Ads SDK 固定为 `13.12.0`，AppMetrica 固定为 `6.6.0`。
 
 ## 快速开始
 
