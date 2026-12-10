@@ -66,6 +66,8 @@
 		5AF6AA832C9D5A8700A9DA40 /* NativeBannerTemplate.xib in Resources */ = {isa = PBXBuildFile; fileRef = 5AF6AA812C9D5A8700A9DA40 /* NativeBannerTemplate.xib */; };
 		5AFA31F226F5B0E800F21A36 /* TradPlusAdBannerViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 5AFA31F026F5B0E800F21A36 /* TradPlusAdBannerViewController.xib */; };
 		5AFA31F326F5B0E800F21A36 /* TradPlusAdBannerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5AFA31F126F5B0E800F21A36 /* TradPlusAdBannerViewController.m */; };
+		105003CCCA4F437D97385B67 /* TradPlusBigoAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 142456135B294078B44D96F7 /* TradPlusBigoAdapter */; };
+		903E9A27DBDB49018DAA6FB2 /* TradPlusMagniteAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 5A1ED139EC29475C8C713DE4 /* TradPlusMagniteAdapter */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -168,6 +170,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				903E9A27DBDB49018DAA6FB2 /* TradPlusMagniteAdapter in Frameworks */,
+				105003CCCA4F437D97385B67 /* TradPlusBigoAdapter in Frameworks */,
 				04E47FDC24971BEF006903C5 /* libz.tbd in Frameworks */,
 				04E47FDA24971BEA006903C5 /* libxml2.tbd in Frameworks */,
 				04E47FD824971BE4006903C5 /* libresolv.tbd in Frameworks */,
@@ -371,6 +375,8 @@
 			dependencies = (
 			);
 			packageProductDependencies = (
+				5A1ED139EC29475C8C713DE4 /* TradPlusMagniteAdapter */,
+				142456135B294078B44D96F7 /* TradPlusBigoAdapter */,
 				7893D87F2066444A88B2002A /* TradPlusAdSDK */,
 				F2E467323CEF41AEAD26757A /* TradPlusAdMobAdapter */,
 				F795DA54E97B4405812DAF53 /* TradPlusMetaAdapter */,
@@ -422,6 +428,8 @@
 			productRefGroup = 048B0216248BF2600003F53E /* Products */;
 			projectDirPath = "";
 			packageReferences = (
+				95537978F9354872B9E95CE5 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Magnite" */,
+				479CD2E96CB24B7B923FB3FE /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Bigo" */,
 				7B77F8BC097D453D85E68ED7 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM" */,
 				D0368235234F48CBA4016063 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-AdMob" */,
 				F16CC2C1355C4A61839B3CD1 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Meta" */,
@@ -748,7 +756,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		D0368235234F48CBA4016063 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-AdMob" */ = {
@@ -756,7 +764,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-AdMob.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		F16CC2C1355C4A61839B3CD1 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Meta" */ = {
@@ -764,7 +772,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Meta.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		164AD4A6073045E781BFDF78 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-AppLovin" */ = {
@@ -772,7 +780,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-AppLovin.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		42FC635DFCC74533A9597A6C /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Unity" */ = {
@@ -780,7 +788,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Unity.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		1736B84A13A1401F90FE5376 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Chartboost" */ = {
@@ -788,7 +796,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Chartboost.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		EB851C8FB21F4806B78F5344 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Ogury" */ = {
@@ -796,7 +804,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Ogury.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		B0E421D4214D455CA00170EA /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-GoogleIMA" */ = {
@@ -804,7 +812,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-GoogleIMA.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		DE29A0E7C26C4933AE7F9BCA /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Pangle" */ = {
@@ -812,7 +820,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Pangle.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		A1B2C3D4E5F64789A0B1C2D3 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-HyBid" */ = {
@@ -820,7 +828,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-HyBid.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		B2C3D4E5F6A74890B1C2D3E4 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Mintegral" */ = {
@@ -828,7 +836,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Mintegral.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		C3D4E5F6A7B84901C2D3E4F5 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Vungle" */ = {
@@ -836,7 +844,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Vungle.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		D4E5F6A7B8C95012D3E4F5A6 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Yandex" */ = {
@@ -844,7 +852,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Yandex.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		E5F6A7B8C9D06123E4F5A6B7 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-TaurusX" */ = {
@@ -852,7 +860,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-TaurusX.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		F1A2B3C4D5E67890A1B2C3D4 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Moloco" */ = {
@@ -860,7 +868,7 @@
 			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Moloco.git";
 			requirement = {
 				kind = exactVersion;
-				version = 15.19.0;
+				version = 15.20.0;
 			};
 		};
 		4B6B430836274865888D6C0A /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
@@ -868,7 +876,7 @@
 			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
 			requirement = {
 				kind = exactVersion;
-				version = 13.12.0;
+				version = 13.13.0;
 			};
 		};
 		773AB7EC211845FEB2363E79 /* XCRemoteSwiftPackageReference "FBAudienceNetwork" */ = {
@@ -893,6 +901,22 @@
 			requirement = {
 				kind = exactVersion;
 				version = 6.6.0;
+			};
+		};
+		479CD2E96CB24B7B923FB3FE /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Bigo" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Bigo.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.20.0;
+			};
+		};
+		95537978F9354872B9E95CE5 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Magnite" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Magnite.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.20.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -987,6 +1011,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = C8E4F1A02B3D4E5F9A6B7C8D /* XCRemoteSwiftPackageReference "pod_TPMediationHelper_sdk" */;
 			productName = TPMediationHelper;
+		};
+		142456135B294078B44D96F7 /* TradPlusBigoAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 479CD2E96CB24B7B923FB3FE /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Bigo" */;
+			productName = TradPlusBigoAdapter;
+		};
+		5A1ED139EC29475C8C713DE4 /* TradPlusMagniteAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 95537978F9354872B9E95CE5 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Magnite" */;
+			productName = TradPlusMagniteAdapter;
 		};
 /* End XCSwiftPackageProductDependency section */
 /* End XCConfigurationList section */

@@ -3,17 +3,17 @@
 TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 
 - SPM 集成示例：本仓库（无需 CocoaPods）
-- CocoaPods 集成示例：[tradplus-ios-demo](https://github.com/tradplus/tradplus-ios-demo)
+- 历史 CocoaPods 集成示例（15.19.0 及以前）：[tradplus-ios-demo](https://github.com/tradplus/tradplus-ios-demo)
 
 命名与官方 SPM 包保持一致（`TradPlusAdSDK-SPM`、`TradPlusAdSDK-SPM-AdMob` 等），SDK 包与 Demo 分离，参考 Google 的 [swift-package-manager-google-mobile-ads](https://github.com/googleads/swift-package-manager-google-mobile-ads) + [googleads-mobile-ios-examples](https://github.com/googleads/googleads-mobile-ios-examples) 模式。
 
 ## 要求
 
 - Xcode 工具链需支持 Swift tools 6.1（本版本验证使用 Xcode 27.1）
-- iOS 15.0+
+- iOS 15.0+（Demo 同时集成了要求 iOS 15 的三方 SDK；主 SDK、Bigo 和 Magnite 本身支持 iOS 12）
 - 直接打开 `TradPlusDemo.xcodeproj`（无需 CocoaPods）
 
-## 已集成的 SPM 包（15.19.0）
+## 已集成的 SPM 包（15.20.0）
 
 | 包 | 说明 |
 |---|---|
@@ -32,10 +32,12 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 | TradPlusAdSDK-SPM-Moloco | Moloco |
 | TradPlusAdSDK-SPM-Chartboost | Chartboost |
 | TradPlusAdSDK-SPM-Ogury | Ogury |
+| [TradPlusAdSDK-SPM-Bigo](https://github.com/tradplus/TradPlusAdSDK-SPM-Bigo) | Bigo `6.2.0` |
+| [TradPlusAdSDK-SPM-Magnite](https://github.com/tradplus/TradPlusAdSDK-SPM-Magnite) | Magnite `1.0.6` |
 | [TPMediationHelper](https://github.com/tradplus/pod_TPMediationHelper_sdk) | 测试与排查工具 `1.4.2` |
 
 > `TPCrossAdapter` 已默认包含在 `TradPlusAdSDK-SPM` 主包中，无需单独添加。
-> Google Mobile Ads SDK 固定为 `13.12.0`，AppMetrica 固定为 `6.6.0`。
+> Google Mobile Ads SDK 固定为 `13.13.0`，AppMetrica 固定为 `6.6.0`。
 
 ## 快速开始
 
