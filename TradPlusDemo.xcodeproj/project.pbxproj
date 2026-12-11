@@ -68,6 +68,7 @@
 		5AFA31F326F5B0E800F21A36 /* TradPlusAdBannerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5AFA31F126F5B0E800F21A36 /* TradPlusAdBannerViewController.m */; };
 		105003CCCA4F437D97385B67 /* TradPlusBigoAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 142456135B294078B44D96F7 /* TradPlusBigoAdapter */; };
 		903E9A27DBDB49018DAA6FB2 /* TradPlusMagniteAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 5A1ED139EC29475C8C713DE4 /* TradPlusMagniteAdapter */; };
+		C4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = D4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -170,6 +171,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter in Frameworks */,
 				903E9A27DBDB49018DAA6FB2 /* TradPlusMagniteAdapter in Frameworks */,
 				105003CCCA4F437D97385B67 /* TradPlusBigoAdapter in Frameworks */,
 				04E47FDC24971BEF006903C5 /* libz.tbd in Frameworks */,
@@ -375,6 +377,7 @@
 			dependencies = (
 			);
 			packageProductDependencies = (
+				D4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter */,
 				5A1ED139EC29475C8C713DE4 /* TradPlusMagniteAdapter */,
 				142456135B294078B44D96F7 /* TradPlusBigoAdapter */,
 				7893D87F2066444A88B2002A /* TradPlusAdSDK */,
@@ -428,6 +431,7 @@
 			productRefGroup = 048B0216248BF2600003F53E /* Products */;
 			projectDirPath = "";
 			packageReferences = (
+				E4A32B4C5D6E7F8012345678 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-ZMaticoo" */,
 				95537978F9354872B9E95CE5 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Magnite" */,
 				479CD2E96CB24B7B923FB3FE /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Bigo" */,
 				7B77F8BC097D453D85E68ED7 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM" */,
@@ -919,6 +923,14 @@
 				version = 15.20.0;
 			};
 		};
+		E4A32B4C5D6E7F8012345678 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-ZMaticoo" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-ZMaticoo.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.20.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -1021,6 +1033,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 95537978F9354872B9E95CE5 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Magnite" */;
 			productName = TradPlusMagniteAdapter;
+		};
+		D4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E4A32B4C5D6E7F8012345678 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-ZMaticoo" */;
+			productName = TradPlusZMaticooAdapter;
 		};
 /* End XCSwiftPackageProductDependency section */
 /* End XCConfigurationList section */

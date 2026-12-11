@@ -10,7 +10,7 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 ## 要求
 
 - Xcode 工具链需支持 Swift tools 6.1（本版本验证使用 Xcode 27.1）
-- iOS 15.0+（Demo 同时集成了要求 iOS 15 的三方 SDK；主 SDK、Bigo 和 Magnite 本身支持 iOS 12）
+- iOS 15.0+（Demo 同时集成了要求 iOS 15 的三方 SDK；主 SDK、Bigo、Magnite 和 zMaticoo 本身支持 iOS 12）
 - 直接打开 `TradPlusDemo.xcodeproj`（无需 CocoaPods）
 
 ## 已集成的 SPM 包（15.20.0）
@@ -34,6 +34,7 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 | TradPlusAdSDK-SPM-Ogury | Ogury |
 | [TradPlusAdSDK-SPM-Bigo](https://github.com/tradplus/TradPlusAdSDK-SPM-Bigo) | Bigo `6.2.0` |
 | [TradPlusAdSDK-SPM-Magnite](https://github.com/tradplus/TradPlusAdSDK-SPM-Magnite) | Magnite `1.0.6` |
+| [TradPlusAdSDK-SPM-ZMaticoo](https://github.com/tradplus/TradPlusAdSDK-SPM-ZMaticoo) | zMaticoo `2.3.3` |
 | [TPMediationHelper](https://github.com/tradplus/pod_TPMediationHelper_sdk) | 测试与排查工具 `1.4.2` |
 
 > `TPCrossAdapter` 已默认包含在 `TradPlusAdSDK-SPM` 主包中，无需单独添加。
