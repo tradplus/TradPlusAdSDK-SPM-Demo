@@ -69,6 +69,15 @@
 		105003CCCA4F437D97385B67 /* TradPlusBigoAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 142456135B294078B44D96F7 /* TradPlusBigoAdapter */; };
 		903E9A27DBDB49018DAA6FB2 /* TradPlusMagniteAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 5A1ED139EC29475C8C713DE4 /* TradPlusMagniteAdapter */; };
 		C4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = D4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter */; };
+		A5E82F3B47484126A07D9085 /* TradPlusFyberAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = F1BCF741875A47E2806C2D20 /* TradPlusFyberAdapter */; };
+		40D69F82373C4263AF0F7F14 /* TradPlusInMobiAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 2D01B143AC714084A9F100E7 /* TradPlusInMobiAdapter */; };
+		0EA9EAF331B2466BA5E315C7 /* TradPlusIronSourceAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = A23B830EE4A04ED2ADB487ED /* TradPlusIronSourceAdapter */; };
+		8784181D6FFF487A8A65BE73 /* TradPlusMaioAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = E6B9595A526A40FCA383494D /* TradPlusMaioAdapter */; };
+		F7FF05F70DE449899105FF52 /* TradPlusMyTargetAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = CF56073670C048E89DA2D279 /* TradPlusMyTargetAdapter */; };
+		AD02720F07AE42088F17D533 /* TradPlusSigmobAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 1829599CDB2D44B98D32414F /* TradPlusSigmobAdapter */; };
+		438554B8044D4EABA6E320A3 /* TradPlusSmaatoAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 3F2C4EACD60F49AA9760E331 /* TradPlusSmaatoAdapter */; };
+		D290DB27AF8C41FF9BD00EC0 /* TradPlusStartAppAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 2CE8D51B130E43C7B286CED1 /* TradPlusStartAppAdapter */; };
+		61882A6E574A431688F0F297 /* TradPlusTapjoyAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 1CC65FF5E4D9453E84376B95 /* TradPlusTapjoyAdapter */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -172,6 +181,15 @@
 			buildActionMask = 2147483647;
 			files = (
 				C4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter in Frameworks */,
+				A5E82F3B47484126A07D9085 /* TradPlusFyberAdapter in Frameworks */,
+				40D69F82373C4263AF0F7F14 /* TradPlusInMobiAdapter in Frameworks */,
+				0EA9EAF331B2466BA5E315C7 /* TradPlusIronSourceAdapter in Frameworks */,
+				8784181D6FFF487A8A65BE73 /* TradPlusMaioAdapter in Frameworks */,
+				F7FF05F70DE449899105FF52 /* TradPlusMyTargetAdapter in Frameworks */,
+				AD02720F07AE42088F17D533 /* TradPlusSigmobAdapter in Frameworks */,
+				438554B8044D4EABA6E320A3 /* TradPlusSmaatoAdapter in Frameworks */,
+				D290DB27AF8C41FF9BD00EC0 /* TradPlusStartAppAdapter in Frameworks */,
+				61882A6E574A431688F0F297 /* TradPlusTapjoyAdapter in Frameworks */,
 				903E9A27DBDB49018DAA6FB2 /* TradPlusMagniteAdapter in Frameworks */,
 				105003CCCA4F437D97385B67 /* TradPlusBigoAdapter in Frameworks */,
 				04E47FDC24971BEF006903C5 /* libz.tbd in Frameworks */,
@@ -378,6 +396,15 @@
 			);
 			packageProductDependencies = (
 				D4A32B4C5D6E7F8012345678 /* TradPlusZMaticooAdapter */,
+				F1BCF741875A47E2806C2D20 /* TradPlusFyberAdapter */,
+				2D01B143AC714084A9F100E7 /* TradPlusInMobiAdapter */,
+				A23B830EE4A04ED2ADB487ED /* TradPlusIronSourceAdapter */,
+				E6B9595A526A40FCA383494D /* TradPlusMaioAdapter */,
+				CF56073670C048E89DA2D279 /* TradPlusMyTargetAdapter */,
+				1829599CDB2D44B98D32414F /* TradPlusSigmobAdapter */,
+				3F2C4EACD60F49AA9760E331 /* TradPlusSmaatoAdapter */,
+				2CE8D51B130E43C7B286CED1 /* TradPlusStartAppAdapter */,
+				1CC65FF5E4D9453E84376B95 /* TradPlusTapjoyAdapter */,
 				5A1ED139EC29475C8C713DE4 /* TradPlusMagniteAdapter */,
 				142456135B294078B44D96F7 /* TradPlusBigoAdapter */,
 				7893D87F2066444A88B2002A /* TradPlusAdSDK */,
@@ -432,6 +459,15 @@
 			projectDirPath = "";
 			packageReferences = (
 				E4A32B4C5D6E7F8012345678 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-ZMaticoo" */,
+				9A69D6D2409847D49D215394 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Fyber" */,
+				83392E1ECB2E44F28D8986C6 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-InMobi" */,
+				08BAAE05D15B4CBCA0FB85D7 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-IronSource" */,
+				9D25EDA376514A7B92B0A7A6 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Maio" */,
+				108CEC4C8BE4442AA360EF8D /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-MyTarget" */,
+				7448E8496A4D4D8E93DCA679 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Sigmob" */,
+				F72988D623864085BE291C1A /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Smaato" */,
+				19CFA6DF9D8D4CB6A9E0F2E0 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-StartApp" */,
+				4EF408F9574045B3A3B6B375 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Tapjoy" */,
 				95537978F9354872B9E95CE5 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Magnite" */,
 				479CD2E96CB24B7B923FB3FE /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Bigo" */,
 				7B77F8BC097D453D85E68ED7 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM" */,
@@ -931,6 +967,78 @@
 				version = 15.21.0;
 			};
 		};
+		9A69D6D2409847D49D215394 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Fyber" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Fyber.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
+		83392E1ECB2E44F28D8986C6 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-InMobi" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-InMobi.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
+		08BAAE05D15B4CBCA0FB85D7 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-IronSource" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-IronSource.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
+		9D25EDA376514A7B92B0A7A6 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Maio" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Maio.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
+		108CEC4C8BE4442AA360EF8D /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-MyTarget" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-MyTarget.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
+		7448E8496A4D4D8E93DCA679 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Sigmob" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Sigmob.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
+		F72988D623864085BE291C1A /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Smaato" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Smaato.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
+		19CFA6DF9D8D4CB6A9E0F2E0 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-StartApp" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-StartApp.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
+		4EF408F9574045B3A3B6B375 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Tapjoy" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tradplus/TradPlusAdSDK-SPM-Tapjoy.git";
+			requirement = {
+				kind = exactVersion;
+				version = 15.21.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -1038,6 +1146,51 @@
 			isa = XCSwiftPackageProductDependency;
 			package = E4A32B4C5D6E7F8012345678 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-ZMaticoo" */;
 			productName = TradPlusZMaticooAdapter;
+		};
+		F1BCF741875A47E2806C2D20 /* TradPlusFyberAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A69D6D2409847D49D215394 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Fyber" */;
+			productName = TradPlusFyberAdapter;
+		};
+		2D01B143AC714084A9F100E7 /* TradPlusInMobiAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 83392E1ECB2E44F28D8986C6 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-InMobi" */;
+			productName = TradPlusInMobiAdapter;
+		};
+		A23B830EE4A04ED2ADB487ED /* TradPlusIronSourceAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 08BAAE05D15B4CBCA0FB85D7 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-IronSource" */;
+			productName = TradPlusIronSourceAdapter;
+		};
+		E6B9595A526A40FCA383494D /* TradPlusMaioAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9D25EDA376514A7B92B0A7A6 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Maio" */;
+			productName = TradPlusMaioAdapter;
+		};
+		CF56073670C048E89DA2D279 /* TradPlusMyTargetAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 108CEC4C8BE4442AA360EF8D /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-MyTarget" */;
+			productName = TradPlusMyTargetAdapter;
+		};
+		1829599CDB2D44B98D32414F /* TradPlusSigmobAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7448E8496A4D4D8E93DCA679 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Sigmob" */;
+			productName = TradPlusSigmobAdapter;
+		};
+		3F2C4EACD60F49AA9760E331 /* TradPlusSmaatoAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F72988D623864085BE291C1A /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Smaato" */;
+			productName = TradPlusSmaatoAdapter;
+		};
+		2CE8D51B130E43C7B286CED1 /* TradPlusStartAppAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 19CFA6DF9D8D4CB6A9E0F2E0 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-StartApp" */;
+			productName = TradPlusStartAppAdapter;
+		};
+		1CC65FF5E4D9453E84376B95 /* TradPlusTapjoyAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4EF408F9574045B3A3B6B375 /* XCRemoteSwiftPackageReference "TradPlusAdSDK-SPM-Tapjoy" */;
+			productName = TradPlusTapjoyAdapter;
 		};
 /* End XCSwiftPackageProductDependency section */
 /* End XCConfigurationList section */

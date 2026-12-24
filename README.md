@@ -15,6 +15,8 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 
 ## 已集成的 SPM 包（15.21.0）
 
+Demo 集成主 SDK 和已发布的全部 26 个独立 Adapter。接入自己的项目时，按需选择广告平台即可。
+
 | 包 | 说明 |
 |---|---|
 | [TradPlusAdSDK-SPM](https://github.com/tradplus/TradPlusAdSDK-SPM) | 主 SDK |
@@ -35,6 +37,15 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 | [TradPlusAdSDK-SPM-Bigo](https://github.com/tradplus/TradPlusAdSDK-SPM-Bigo) | Bigo `6.2.0` |
 | [TradPlusAdSDK-SPM-Magnite](https://github.com/tradplus/TradPlusAdSDK-SPM-Magnite) | Magnite `1.0.6` |
 | [TradPlusAdSDK-SPM-ZMaticoo](https://github.com/tradplus/TradPlusAdSDK-SPM-ZMaticoo) | zMaticoo `2.3.3` |
+| [TradPlusAdSDK-SPM-Fyber](https://github.com/tradplus/TradPlusAdSDK-SPM-Fyber) | DT Exchange / Fyber |
+| [TradPlusAdSDK-SPM-InMobi](https://github.com/tradplus/TradPlusAdSDK-SPM-InMobi) | InMobi |
+| [TradPlusAdSDK-SPM-IronSource](https://github.com/tradplus/TradPlusAdSDK-SPM-IronSource) | ironSource / LevelPlay |
+| [TradPlusAdSDK-SPM-Maio](https://github.com/tradplus/TradPlusAdSDK-SPM-Maio) | maio |
+| [TradPlusAdSDK-SPM-MyTarget](https://github.com/tradplus/TradPlusAdSDK-SPM-MyTarget) | myTarget |
+| [TradPlusAdSDK-SPM-Sigmob](https://github.com/tradplus/TradPlusAdSDK-SPM-Sigmob) | Sigmob |
+| [TradPlusAdSDK-SPM-Smaato](https://github.com/tradplus/TradPlusAdSDK-SPM-Smaato) | Smaato |
+| [TradPlusAdSDK-SPM-StartApp](https://github.com/tradplus/TradPlusAdSDK-SPM-StartApp) | Start.io / StartApp |
+| [TradPlusAdSDK-SPM-Tapjoy](https://github.com/tradplus/TradPlusAdSDK-SPM-Tapjoy) | Tapjoy |
 | [TPMediationHelper](https://github.com/tradplus/pod_TPMediationHelper_sdk) | 测试与排查工具 `1.4.2` |
 
 > `TPCrossAdapter` 已默认包含在 [TradPlusAdSDK-SPM](https://github.com/tradplus/TradPlusAdSDK-SPM) 主包中，无需单独添加。
