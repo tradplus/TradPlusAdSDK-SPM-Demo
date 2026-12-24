@@ -13,7 +13,7 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 - iOS 15.0+（Demo 同时集成了要求 iOS 15 的三方 SDK；主 SDK、Bigo、Magnite 和 zMaticoo 本身支持 iOS 12）
 - 直接打开 `TradPlusDemo.xcodeproj`（无需 CocoaPods）
 
-## 已集成的 SPM 包（15.20.1）
+## 已集成的 SPM 包（15.21.0）
 
 | 包 | 说明 |
 |---|---|
@@ -38,15 +38,13 @@ TradPlus iOS 广告 SDK 的 **Swift Package Manager** 集成示例工程。
 | [TPMediationHelper](https://github.com/tradplus/pod_TPMediationHelper_sdk) | 测试与排查工具 `1.4.2` |
 
 > `TPCrossAdapter` 已默认包含在 [TradPlusAdSDK-SPM](https://github.com/tradplus/TradPlusAdSDK-SPM) 主包中，无需单独添加。
-> Google Mobile Ads SDK 固定为 `13.13.0`，AppMetrica 固定为 `6.6.0`。
+> 主包自动引入 TPExchange `13.8.90`。Demo 将 Google Mobile Ads SDK 固定为 `13.13.0`，AppMetrica 固定为 `6.6.0`。
 
-## 从 15.20.0 升级
+## 从 15.20.x 升级到 15.21.0
 
-1. 在 Xcode 项目设置的 **Package Dependencies** 中，将直接添加的 `TradPlusAdSDK-SPM` 和所有已接入的 `TradPlusAdSDK-SPM-*` 包一起设为 **Exact Version** `15.20.1`。如果主包由 Adapter 间接引入，无需另加主包。
+1. 在 Xcode 项目设置的 **Package Dependencies** 中，将直接添加的 `TradPlusAdSDK-SPM` 和所有已接入的 `TradPlusAdSDK-SPM-*` 包一起设为 **Exact Version** `15.21.0`。如果主包由 Adapter 间接引入，无需另加主包。
 2. 等待 Xcode 完成解析。修改过程中可能会暂时提示版本冲突，请确认所有 TradPlus 包都已切换到同一版本。三方 SDK 和测试工具沿用各自的版本。
-3. 检查 `Package.resolved` 中的 TradPlus 主包及 Adapter 版本，确认 Debug 和 Release 均保留 `$(inherited) -ObjC`，然后编译运行。无需重新添加依赖或修改广告调用代码。
-
-本次更新优化了 SwiftPM 资源查找。Bigo、Magnite、zMaticoo、IronSource-Legacy 和 Sigmob 的 Swift 包版本为 `15.20.1`，复用了 `15.20.0` Adapter 二进制，因此 Adapter 日志仍可能显示 `15.20.0`。
+3. 检查 `Package.resolved`，确认 TradPlus 主包及 Adapter 均为 `15.21.0`，TPExchange 为 `13.8.90`。在 Debug 和 Release 的 **Other Linker Flags** 中保留 `-ObjC`，然后编译运行。
 
 ## 快速开始
 
@@ -60,7 +58,7 @@ open TradPlusDemo.xcodeproj
 ```bash
 xcodebuild -project TradPlusDemo.xcodeproj -scheme TradPlusDemo \
   -destination 'generic/platform=iOS Simulator' \
-  -resolvePackageDependencies build
+  build
 ```
 
 ## 测试工具
